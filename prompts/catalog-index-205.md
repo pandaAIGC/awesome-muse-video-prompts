@@ -1,6 +1,6 @@
 # Prompt Catalog Index (205 field-tested prompts)
 
-Catalog integrated from apimodels/muse-video-prompts (CC BY 4.0). English-language prompts are reproduced in full in the category files; non-English originals are indexed here with English titles and source links so this repository stays English-only. Prompt copyright belongs to the original authors.
+Catalog integrated from apimodels/muse-video-prompts (CC BY 4.0). English-language prompts are reproduced in full in the category files; non-English originals are indexed here with English titles and source links. Prompt copyright belongs to the original authors.
 
 
 ## ASMR (2)

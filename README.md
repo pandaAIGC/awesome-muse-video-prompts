@@ -1,6 +1,6 @@
 # Muse Video Prompts Skill
 
-A comprehensive, English-only Agent Skill for AI video generation: prompt frameworks, copy-paste templates, 300+ field-tested prompts, a virtual film-crew workflow, an animation pipeline, continuity QA, and multi-model adaptation — integrated and deduplicated from eight open-source collections.
+A comprehensive Agent Skill for AI video generation: prompt frameworks, copy-paste templates, 300+ field-tested prompts, a virtual film-crew workflow, an animation pipeline, continuity QA, and multi-model adaptation — integrated and deduplicated from eight open-source collections.
 
 ## What is inside
 

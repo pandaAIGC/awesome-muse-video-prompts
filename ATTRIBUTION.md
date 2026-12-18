@@ -1,6 +1,6 @@
 # Attribution and Provenance
 
-This repository integrates eight open-source projects into one English-only skill. Duplicated techniques were deduplicated; overlapping prompt categories were merged. Per-file provenance headers mark copied material.
+This repository integrates eight open-source projects into one skill. Duplicated techniques were deduplicated; overlapping prompt categories were merged. Per-file provenance headers mark copied material.
 
 ## Upstream sources
 
@@ -10,7 +10,7 @@ This repository integrates eight open-source projects into one English-only skil
 
 2. **apimodels/muse-video-prompts** (CC BY 4.0)
    205 field-tested prompts across 13 categories, collected from X with author credits.
-   Integrated into: `prompts/catalog-index-205.md` (full index, English titles, source links) and `prompts/apimodels-*.md` (English-language prompts reproduced in full with author credit). Non-English originals are indexed only, to keep this repository English-only. Prompt copyright belongs to the original authors.
+   Integrated into: `prompts/catalog-index-205.md` (full index, English titles, source links) and `prompts/apimodels-*.md` (English-language prompts reproduced in full with author credit). Non-English originals are indexed with English titles and source links. Prompt copyright belongs to the original authors.
 
 3. **LuoJiangYong/muse-video-skill** (MIT, Copyright (c) 2026 Jiang Yong Luo)
    Virtual film-crew workflow (director/writer/DP/art/VFX/sound), 38-case technique library, multi-model compiler.
