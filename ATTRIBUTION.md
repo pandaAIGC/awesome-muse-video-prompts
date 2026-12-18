@@ -38,7 +38,7 @@ This repository integrates eight open-source projects into one skill. Duplicated
 
 ## Chinese prompts (`prompts/zh/`)
 
-Original Chinese prompts are reproduced in `prompts/zh/` under their upstream licenses, credited per file/entry: apimodels (CC BY 4.0, 168 prompts, prompt text © original authors), museaigen (MIT, 126 prompts), imagineVid (CC BY 4.0, 9 cases), LuoJiangYong (MIT, 39 case files), masonmosen (MIT, 8 template/workflow files). dichenxiang has no license file, so none of its text is reproduced.
+Original Chinese prompts are reproduced in `prompts/zh/` under their upstream licenses, credited per file/entry: apimodels (CC BY 4.0, 168 prompts, prompt text © original authors), museaigen (MIT, 126 prompts), imagineVid (CC BY 4.0, 9 cases), LuoJiangYong (MIT, 38 cases + 1 index), masonmosen (MIT, 8 template/workflow files). dichenxiang has no license file, so none of its text is reproduced.
 
 ## License of this repository
 

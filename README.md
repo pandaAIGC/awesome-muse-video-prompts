@@ -1,4 +1,4 @@
-# Muse Video Prompts Skill
+# Awesome Muse Video Prompts
 
 A comprehensive Agent Skill for AI video generation: prompt frameworks, copy-paste templates, 300+ field-tested prompts, a virtual film-crew workflow, an animation pipeline, continuity QA, and multi-model adaptation — integrated and deduplicated from eight open-source collections.
 
@@ -20,6 +20,7 @@ A comprehensive Agent Skill for AI video generation: prompt frameworks, copy-pas
 | `references/troubleshooting.md` | Failure modes and fixes |
 | `prompts/` | Prompt libraries by category + a 205-prompt catalog index with source links |
 | `prompts/zh/` | 300+ original Chinese prompts （中文提示词） by category/topic, with author and source credit — see `prompts/zh/README.md` |
+| [`prompts/zh/luojiangyong-cases/`](prompts/zh/luojiangyong-cases/INDEX.md) | LuoJiangYong’s film and advertising techniques (38 cases + 1 index) |
 | `examples/` | End-to-end worked examples and a full animated-short example |
 | `skills-library/` | Ten universal video skills (prompt craft, cinematic direction, character consistency, dialogue/audio, model adapters, QA, assembly, editing, story/shots) |
 | `sources/` | Upstream English documentation kept for provenance |
