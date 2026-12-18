@@ -36,6 +36,10 @@ This repository integrates eight open-source projects into one skill. Duplicated
    Real-clip prompt cases focused on spatiotemporal consistency and camera-move breakdowns.
    Integrated into: `prompts/imaginevid-consistency-cases.md`, `sources/imaginevid-*.md` (copied with attribution). Case rights belong to their creators.
 
+## Chinese prompts (`prompts/zh/`)
+
+Original Chinese prompts are reproduced in `prompts/zh/` under their upstream licenses, credited per file/entry: apimodels (CC BY 4.0, 168 prompts, prompt text © original authors), museaigen (MIT, 126 prompts), imagineVid (CC BY 4.0, 9 cases), LuoJiangYong (MIT, 39 case files), masonmosen (MIT, 8 template/workflow files). dichenxiang has no license file, so none of its text is reproduced.
+
 ## License of this repository
 
 Original synthesis, organization, templates, and examples in this repository are MIT-licensed; see `LICENSE`. Copied upstream material remains under its original MIT or CC BY 4.0 terms as noted above.

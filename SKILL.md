@@ -10,7 +10,7 @@ description: Write, adapt, reverse-engineer, and QA AI video prompts (Muse Video
 | Task | Load |
 |---|---|
 | Write any single prompt | `references/six-part-framework.md` |
-| Street / POV / vlog / selfie / portrait / landscape / dance / product / ASMR / period / fantasy / transition | `references/shot-type-templates.md`, then proven wording in `prompts/` |
+| Street / POV / vlog / selfie / portrait / landscape / dance / product / ASMR / period / fantasy / transition | `references/shot-type-templates.md`, then proven wording in `prompts/` (Chinese originals: `prompts/zh/`) |
 | Video longer than one generation (30s+) | `references/long-video-segmentation.md` |
 | Character drift, morphing, consistency | `references/continuity-qa.md` + `references/troubleshooting.md` |
 | Full production: script, storyboard, art direction | `references/virtual-crew-workflow.md` |
