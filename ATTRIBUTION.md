@@ -22,7 +22,7 @@ This repository integrates eight open-source projects into one skill. Duplicated
 
 5. **sonlovinbot-team/Muse-animated-short-film** (MIT, Copyright (c) 2026 Dang Huu Son)
    Animated-short pipeline: character sheets, story/script, keyframes, mega-prompts, VO, assembly.
-   Integrated into: `references/animation-pipeline.md` (original English synthesis), `examples/animation/` (upstream English references and worked example, copied with attribution).
+   Integrated into: `references/animation-pipeline.md` (original English synthesis), `examples/animation/` (English translations of upstream references and the worked example, with attribution).
 
 6. **dichenxiang/muse-video-prompt** (no license file)
    Director-interview storyboard expansion, video-to-prompt reverse engineering, continuity validation.

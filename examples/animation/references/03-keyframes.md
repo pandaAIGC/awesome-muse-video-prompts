@@ -1,25 +1,30 @@
-<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), copied with attribution -->
+<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), translated with attribution -->
 
-# Giai đoạn 3 — Keyframes (Khung hình chốt)
+# Stage 3 — Keyframes
 
-## Mục đích
-Vẽ trước các "cột mốc" hình ảnh của phim: K1..K(N+1) cho N cảnh. Keyframe = first frame và last frame của từng cảnh. Có keyframes rồi thì video chỉ việc "đi từ A đến B".
+## Purpose
 
-## Quy trình
-1. Từ STORY.md, liệt kê K1..K(N+1): K1 = first frame cảnh 1, K2 = last frame cảnh 1 = first frame cảnh 2, ..., K(N+1) = last frame cảnh N.
-2. Với mỗi keyframe, generate ảnh 16:9, **nạp character sheet của nhân vật xuất hiện trong frame làm ref trước**, rồi mới đến mô tả:
+Generate the opening and closing images for each scene in advance. A film with N scenes uses N+1 keyframes, from K1 to K(N+1).
+
+## Workflow
+
+1. List the keyframes from `STORY.md`. K1 opens scene 1, K2 closes scene 1 and opens scene 2, and K(N+1) closes the final scene.
+2. Generate each keyframe at the agreed aspect ratio. **Attach the sheets of the characters appearing in the frame first**, then provide the prompt.
+
    ```
    /opt/hatch/bin/media-generation --media-subagent-output-type image \
      --orientation landscape \
      --image-file <path/character-sheet.webp> \
      --output-dir <project>/keyframes \
-     "<mô tả keyframe, style lock + character lock chép từ STORY.md>"
+     "<keyframe description, style lock, and character lock copied from STORY.md>"
    ```
-3. Kiểm tra từng keyframe: 16:9, nhân vật on-model (so với sheet), ánh sáng/không khí đúng beat của cảnh.
-4. Đặt tên file rõ ràng: `k1-city-dusk.webp`, `k2-spark-falls.webp`...
+
+3. Check each keyframe's aspect ratio, compare character details against their sheets, and check the lighting and mood against the scene beat.
+4. Use clear filenames such as `k1-city-dusk.webp` and `k2-spark-falls.webp`.
 
 ## Checklist
-- [ ] Đủ K1..K(N+1), không thiếu mốc nào
-- [ ] K_cuối_cảnh_N và K_đầu_cảnh_N+1 là CÙNG MỘT FILE (luật match-cut)
-- [ ] Nhân vật trong keyframe khớp character sheet
-- [ ] Tất cả 16:9
+
+- [ ] Every keyframe from K1 to K(N+1) exists.
+- [ ] Scene N's last frame and scene N+1's first frame use the same file.
+- [ ] All characters match their reference sheets.
+- [ ] All images use the agreed aspect ratio.
