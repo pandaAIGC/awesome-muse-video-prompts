@@ -1,41 +1,38 @@
-<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), copied with attribution -->
+<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), translated with attribution -->
 
-# 🏮 Tác phẩm mẫu: "The Last Lantern" · Ngọn Đèn Cuối Cùng
+# 🏮 The Last Lantern
 
-![The Last Lantern](../../docs/assets/poster.jpg)
+A **16:9 animated short with eight scenes and an 85–90 second running time**, produced end to end in Muse AI. The project tested the pipeline with soft 2D Disney/Pixar-style animation and narration.
 
-Phim hoạt hình ngắn **8 cảnh, ~85–90 giây, 16:9**, phong cách 2D Disney/Pixar, thuyết minh Việt – Anh — làm từ đầu đến cuối trên Muse AI bằng skill này. Đây là dự án đã dùng để kiểm chứng pipeline.
+> Milo the lamplighter, Princess Lyra, and Ember the fire fox brave a storm to relight the Royal Lantern of Solmar.
 
-> Cậu bé thắp đèn Milo, công chúa Lyra và chú cáo lửa Ember vượt cơn bão để thắp lại Đèn Hoàng Gia của vương quốc Solmar.
+## Project files
 
-## Bộ file của dự án
-
-| File | Giai đoạn | Nội dung |
+| File | Stage | Contents |
 |---|---|---|
-| [`STORY.md`](STORY.md) | 2 · Story bible | Logline, thế giới, character lock, style lock, 8 nhịp cảnh, mô-típ nhạc |
-| [`MEGA_PROMPTS.md`](MEGA_PROMPTS.md) | 4 · Mega prompts | 8 prompt copy-paste, thứ tự nạp ref, ghi chú dựng |
-| [`VO_SCRIPT.md`](VO_SCRIPT.md) | 6 · Thuyết minh | 8 câu kể chuyện, bản Anh + Việt, mốc thời gian |
-| [`FLOW.md`](FLOW.md) | 0 → 7 | Dự án đi qua từng giai đoạn: việc làm, file ra, điểm chốt |
+| [`STORY.md`](STORY.md) | 2 · Story bible | Logline, world, character and style locks, eight scene beats, and musical motif |
+| [`MEGA_PROMPTS.md`](MEGA_PROMPTS.md) | 4 · Mega prompts | Eight ready-to-use prompts, reference order, and production notes |
+| [`VO_SCRIPT.md`](VO_SCRIPT.md) | 6 · Voice-over | English narration with approximate timecodes |
+| [`FLOW.md`](FLOW.md) | 0 → 7 | Tasks, outputs, and approval points for each stage |
 
-## Nhân vật (Giai đoạn 1)
+## Characters (Stage 1)
 
 | Milo | Lyra | Ember |
 |---|---|---|
-| ![Milo](../../docs/assets/characters/milo-sheet.jpg) | ![Lyra](../../docs/assets/characters/lyra-sheet.jpg) | ![Ember](../../docs/assets/characters/ember-sheet.jpg) |
-| Cậu bé 10 tuổi, áo khoác người giữ đèn | Công chúa 9 tuổi, áo choàng sao | Cáo con làm từ ánh lửa |
+| [Character sheet](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/characters/milo-sheet.jpg) | [Character sheet](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/characters/lyra-sheet.jpg) | [Character sheet](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/characters/ember-sheet.jpg) |
+| Ten-year-old lamplighter in a keeper's jacket | Nine-year-old princess in a starry cape | Baby fox made of firelight |
 
-## Keyframes (Giai đoạn 3)
+## Keyframes (Stage 3)
 
-| K1 · Cảnh 1 bắt đầu | K2 · Cảnh 1 → 2 |
+| Keyframe | Where it appears |
 |---|---|
-| ![K1](../../docs/assets/keyframes/k1-city-dusk.jpg) | ![K2](../../docs/assets/keyframes/k2-spark-falls.jpg) |
-| **K3 · Cảnh 2 → 3** | **K7 · Cảnh 6 → 7** |
-| ![K3](../../docs/assets/keyframes/k3-ember-sneeze.jpg) | ![K7](../../docs/assets/keyframes/k7-door-light.jpg) |
+| [K1](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/keyframes/k1-city-dusk.jpg) | Opening of scene 1 |
+| [K2](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/keyframes/k2-spark-falls.jpg) | Scenes 1 → 2 |
+| [K3](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/keyframes/k3-ember-sneeze.jpg) | Scenes 2 → 3 |
+| [K7](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/keyframes/k7-door-light.jpg) | Scenes 6 → 7 |
 
-Mỗi keyframe vừa là khung cuối của cảnh trước, vừa là khung đầu của cảnh sau — xem [`FLOW.md`](FLOW.md).
+At each cut, the previous scene's last frame is also the next scene's first frame. See [`FLOW.md`](FLOW.md).
 
-## Xem trong video
+## Video
 
-[![Video giới thiệu Muse AI](../../docs/assets/video-thumbnail.jpg)](https://youtu.be/kysOeBo5Qtw)
-
-Video giới thiệu Muse AI (tạo ảnh, video, audio) — có cảnh từ "The Last Lantern".
+The [Muse AI demo](https://youtu.be/kysOeBo5Qtw) covers image, video, and audio generation and includes footage from the short. The [project poster](https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/72561de52eb8e9ee240f5f79d0485e8d584912a8/docs/assets/poster.jpg) is available from the upstream project.

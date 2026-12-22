@@ -5,10 +5,10 @@ Source: apimodels/muse-video-prompts (CC BY 4.0); each prompt credited to its au
 
 ## MV075 — All-purpose phone selfie template
 
-Author: @NeonScribe07 · Nones · 9:16 · [Original post](https://x.com/NeonScribe07/status/2106018068619292924)
+Author: @NeonScribe07 · Nones · 9:16 · English translation · [Original post](https://x.com/NeonScribe07/status/2106018068619292924)
 
 ```text
-Smartphone selfie, 9:16, arm's length, handheld shake, autofocus breathing, wide-angle distortion. [Nhân vật: tuổi, dân tộc, chi tiết da, tóc, trang phục]. Cô ấy [hành động]. Ánh sáng cửa sổ trái hơi cháy, da thật không filter, noise kiểu iPhone. Nền phòng ngủ mờ. Audio: room tone, tiếng thở. NEGATIVE: airbrushed skin, CGI, cartoon, perfect symmetry, studio light, text, watermark.
+Smartphone selfie, 9:16, arm's length, handheld shake, autofocus breathing, wide-angle distortion. [Character: age, ethnicity, skin details, hair, clothing]. She [action]. Slightly blown-out window light from the left, natural unfiltered skin, iPhone-style video noise. Blurred bedroom background. Audio: room tone, breathing. NEGATIVE: airbrushed skin, CGI, cartoon, perfect symmetry, studio light, text, watermark.
 AI-generated selfie
 ```
 

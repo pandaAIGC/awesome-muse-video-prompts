@@ -1,11 +1,13 @@
-<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), copied with attribution -->
+<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), translated with attribution -->
 
-# Giai đoạn 5 — Generate video từng cảnh
+# Stage 5 — Generate Each Scene
 
-## Mục đích
-Biến mỗi mega prompt thành 1 video clip (first frame → last frame), rồi kiểm tra chất lượng trước khi dựng.
+## Purpose
 
-## Câu lệnh
+Generate one video clip per mega prompt, from its opening frame to its closing frame. Review each clip before assembly.
+
+## Command
+
 ```bash
 /opt/hatch/bin/media-generation --media-subagent-output-type video \
   --orientation <landscape | vertical> \
@@ -15,20 +17,22 @@ Biến mỗi mega prompt thành 1 video clip (first frame → last frame), rồi
   --last-frame-image <K-last-frame.webp> \
   --output-dir <project>/videos \
   --timeout-secs 600 \
-  "<mega prompt của cảnh>"
+  "<scene mega prompt>"
 ```
-- `--orientation`: **landscape** nếu dự án khóa 16:9, **vertical** nếu khóa 9:16. Không bao giờ để mặc định khi đã khóa tỷ lệ.
-- `--image-file`: nạp được nhiều file — character sheet LUÔN đứng trước keyframe. Tất cả ref phải cùng tỷ lệ đã khóa (STRICT ASPECT RATIO LOCK).
-- `--last-frame-image`: frame đích để video "đi tới".
-- `--timeout-secs`: video generate lâu, đặt timeout lớn (VD: 600).
 
-## Verify từng clip (bắt buộc, không bỏ qua)
-1. **Kỹ thuật:** `ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,duration -of default=noprint_wrappers=1 <file>`
-   → phải đúng tỷ lệ đã khóa (16:9 hoặc 9:16), đủ thời lượng mong muốn (~10s/clip).
-2. **On-model:** xem frame đầu/giữa/cuối — nhân vật có khớp character sheet không? Lệch → generate lại (giữ nguyên prompt, hoặc siết character lock chặt hơn).
-3. **Continuity:** frame cuối clip N đặt cạnh frame đầu clip N+1 — phải gần như trùng nhau (match-cut). Lệch nhiều → generate lại 1 trong 2 clip.
-4. **Âm thanh gốc:** `ffprobe -show_streams` xem clip có audio stream không — ghi nhận để quyết định ở giai đoạn 7 (giữ + duck dưới VO, hay clip im lặng).
+- Set `--orientation` explicitly to `landscape` for 16:9 or `vertical` for 9:16.
+- Pass each character sheet with `--image-file` before the opening keyframe. All references must share the agreed aspect ratio.
+- Pass the closing keyframe with `--last-frame-image`.
+- Allow time for video generation. The example sets `--timeout-secs 600`.
 
-## Mẹo thực tế
-- Generate các cảnh độc lập có thể chạy song song (mỗi cảnh 1 lệnh riêng).
-- Đừng cố sửa 1 clip quá 2–3 lần — nếu vẫn lệch, quay lại sửa mega prompt (thường do MOTION mô tả mơ hồ hoặc thiếu character lock).
+## Review each clip
+
+1. Run `ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,duration -of default=noprint_wrappers=1 <file>`. Check the agreed aspect ratio and target duration, about 10 seconds per clip in this example.
+2. Check the opening, middle, and closing frames for character consistency. Regenerate with the same prompt or tighten the character lock if needed.
+3. Compare the closing frame of clip N with the opening frame of clip N+1. Regenerate one of the clips if they differ enough to show a visible cut.
+4. Run `ffprobe -show_streams` to check whether the clip carries audio. Record the result so you know which clips have background sound to keep and duck under narration during Stage 7.
+
+## Practical tips
+
+- Independent scenes can be generated in parallel with one command per scene.
+- If a clip still drifts after two or three attempts, revise the mega prompt. Check for vague MOTION instructions or missing character details.

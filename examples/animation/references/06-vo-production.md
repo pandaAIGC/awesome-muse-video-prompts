@@ -1,41 +1,42 @@
-<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), copied with attribution -->
+<!-- Provenance: sonlovinbot-team/Muse-animated-short-film (MIT), translated with attribution -->
 
-# Giai đoạn 6 — Làm VO (thuyết minh)
+# Stage 6 — Voice-over Production
 
-## Triết lý
-VO là **người kể chuyện**, không phải máy đọc. Mỗi cảnh chỉ 1–2 câu đặt ở **đầu cảnh**, rồi để khoảng lặng cho hình ảnh, tiếng động và nhạc. Tổng VO chỉ nên phủ ~50–60% thời lượng phim. Cảnh cảm xúc cao trào có thể **không cần VO** — để nhân vật/moment tự thở (VD: nhân vật cất tiếng hát sau 10 năm im lặng thì VO chỉ nói 1 câu mở rồi im hoàn toàn).
+## Narration
 
-## Bước 1 — Viết VO_SCRIPT.md
-Cho mỗi cảnh:
-- **Timecode:** cảnh N bắt đầu ở giây (N-1)×độ-dài-cảnh. VO vào sau ~1 giây đầu cảnh, dứt trước khi hết cảnh ~2 giây.
-- **2 phiên bản:** tiếng Anh + tiếng Việt (hoặc ngôn ngữ user chọn).
-- **Direction:** ghi chú tone/giọng cho người thu (VD: "trầm xuống ở cuối câu", "bật cười nhẹ trong giọng").
-- Dấu `...` trong script = nghỉ một nhịp (~0,5 giây).
+Use one or two sentences near the start of each scene. Leave space for the visuals, sound effects, and music. Aim for narration across about 50–60% of the film. At an emotional peak, a brief opening line can give way to the scene itself, as when a character begins singing after ten years of silence.
 
-Template 1 cảnh:
+## Step 1 — Write VO_SCRIPT.md
+
+For each scene, include the timecode, the line in the selected language, and delivery notes. With equal-length scenes, scene N starts at (N−1) × scene duration. Start narration about one second into the scene and finish about two seconds before the end. An ellipsis calls for a pause of about half a second.
+
 ```markdown
-## CẢNH N — "<Tên>" (start–end)
-*VO vào lúc X, dứt trước Y.*
-**EN:** <câu tiếng Anh>
-**VI:** <câu tiếng Việt>
-*Direction: <chỉ dẫn giọng>*
+## SCENE N — "<title>" (start–end)
+*Start narration at X and finish before Y.*
+**Narration:** <line>
+*Direction: <delivery notes, such as lower the voice at the end>*
 ```
 
-## Bước 2 — Thu VO
-**Option A: TTS (nhanh, làm mẫu)**
+## Step 2 — Record the narration
+
+### Option A — Text-to-speech
+
 ```bash
-/opt/hatch/bin/tts speak --voice <voice-id> --language <en|vi> \
-  --output <project>/audio/vo_canhN.mp3 --text-stdin <<< "<câu VO>"
+/opt/hatch/bin/tts speak --voice <voice-id> --language <language-code> \
+  --output <project>/audio/vo_sceneN.mp3 --text-stdin <<< "<narration line>"
 ```
-- Chọn voice: xem catalog `/opt/hatch/skills/voice-selector/voice_source.json` (giọng narrator ấm, kể chuyện). Voice tiếng Anh đọc tiếng Việt thường không chuẩn bằng voice bản xứ — nghe thử trước.
-- Truyền text qua `--text-stdin`, không paste vào argument.
-- Kiểm tra thời lượng: `ffprobe -show_entries format=duration` — câu VO phải ngắn hơn thời lượng cảnh.
 
-**Option B: User thu ngoài (chất lượng cao)**
-- Đưa user VO_SCRIPT.md + spec: WAV 48kHz, thu không nhạc nền, đọc 2–3 take mỗi câu.
-- Có thể đưa file TTS mẫu để user tham khảo nhịp đọc.
+- Use the voice catalog at `/opt/hatch/skills/voice-selector/voice_source.json` to find a warm narrator suited to the selected language. Listen to a sample before generating all the lines.
+- Pass the narration through `--text-stdin`.
+- Use `ffprobe -show_entries format=duration` to verify that each recording fits within its scene.
+
+### Option B — Record with a performer
+
+- Share `VO_SCRIPT.md` and the recording specs. Use 48 kHz WAV, record without background music, and capture two or three takes per line.
+- Provide a text-to-speech sample as a pacing reference if helpful.
 
 ## Checklist
-- [ ] VO_SCRIPT.md đủ 2 ngôn ngữ + timecode + direction
-- [ ] Mỗi file VO ngắn hơn cảnh chứa nó
-- [ ] Đã nghe thử toàn bộ, không có câu nào bị ngắt cụt
+
+- [ ] The script includes each timecode and delivery note.
+- [ ] Each recording is shorter than its scene.
+- [ ] Listen to every recording and confirm that each line ends cleanly.
